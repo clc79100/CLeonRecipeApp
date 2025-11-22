@@ -64,7 +64,7 @@ class RecipeViewModel : ViewModel() {
             try {
                 isLoading = true
                 val result = recipeService.getRecipesByUserId(userId)
-                recipes = result.takeLast(5).reversed()
+                recipes = result.reversed()
                 println(result.toString())
             }
             catch (e : Exception){
@@ -96,6 +96,7 @@ class RecipeViewModel : ViewModel() {
                 println(e.toString())
             }
             finally {
+                isGenerated = false
                 getRecipes()
             }
         }

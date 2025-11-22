@@ -34,6 +34,7 @@ import androidx.lifecycle.viewmodel.CreationExtras
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
+import com.pjasoft.recipeapp.ui.Components.LoadingOverlay
 import com.pjasoft.recipeapp.ui.theme.RecipeTheme
 import com.pjasoft.recipeapp.ui.Screens.MainScreenRoute
 import com.pjasoft.recipeapp.ui.Screens.RegisterScreenRoute
@@ -197,6 +198,9 @@ fun RegisterScreen(navController: NavController){
                 )
             }
         }
+    }
+    if (viewModel.isLoading){
+        LoadingOverlay(colors)
     }
 }
 

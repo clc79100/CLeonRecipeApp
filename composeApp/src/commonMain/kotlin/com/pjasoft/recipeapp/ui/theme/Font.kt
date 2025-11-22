@@ -2,27 +2,28 @@ package com.pjasoft.recipeapp.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import org.jetbrains.compose.resources.Font
 import recipeapp512.composeapp.generated.resources.Res
-import recipeapp512.composeapp.generated.resources.ibm_plex_sans_condensed_bold
-import recipeapp512.composeapp.generated.resources.ibm_plex_sans_condensed_light
-import recipeapp512.composeapp.generated.resources.ibm_plex_sans_condensed_medium
-import recipeapp512.composeapp.generated.resources.ibm_plex_sans_condensed_regular
+import recipeapp512.composeapp.generated.resources.play_fair_display_bold
+import recipeapp512.composeapp.generated.resources.play_fair_display_extra_bold
+import recipeapp512.composeapp.generated.resources.play_fair_display_medium
+import recipeapp512.composeapp.generated.resources.play_fair_display_regular
+import recipeapp512.composeapp.generated.resources.play_fair_display_semi_bold
 
 @Composable
-fun ibmPlexSansFontFamily() = FontFamily(
-   Font(Res.font.ibm_plex_sans_condensed_light, weight = FontWeight.Light),
-    Font(Res.font.ibm_plex_sans_condensed_medium, weight = FontWeight.Medium),
-    Font(Res.font.ibm_plex_sans_condensed_regular, weight = FontWeight.Normal),
-    Font(Res.font.ibm_plex_sans_condensed_bold, weight = FontWeight.Bold),
+fun playFairFontFamily() = FontFamily(
+    Font(Res.font.play_fair_display_medium, weight = FontWeight.Medium),
+    Font(Res.font.play_fair_display_regular, weight = FontWeight.Normal),
+    Font(Res.font.play_fair_display_bold, weight = FontWeight.Bold),
+    Font(Res.font.play_fair_display_semi_bold, weight = FontWeight.SemiBold),
+    Font(Res.font.play_fair_display_extra_bold, weight = FontWeight.ExtraBold)
 )
 
 @Composable
-fun imbPlexSansTypography() = Typography().run{
-    val fontFamily = ibmPlexSansFontFamily()
+fun playFairTypography() = Typography().run{
+    val fontFamily = playFairFontFamily()
     copy(
         displayLarge = displayLarge.copy(fontFamily = fontFamily),
         displayMedium = displayMedium.copy(fontFamily = fontFamily),

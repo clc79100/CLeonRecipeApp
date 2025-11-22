@@ -55,6 +55,6 @@ fun RecipeTheme(
     MaterialTheme (
         colorScheme = colors,
         content = content,
-        typography = imbPlexSansTypography()
+        typography = playFairTypography()
         )
 }
